@@ -1,1 +1,1 @@
-[Libre Office COnfiguration](libre_office_config.md)
+[Libre Office Configuration](libre_office_config.md)
