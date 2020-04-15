@@ -1,5 +1,5 @@
 ## Fonts
-To install LaTeX-like Cmputer Modern fonts (Ubuntu):
+To install LaTeX-like Computer Modern fonts (Ubuntu):
 ```
 sudo apt-get install fonts-cmu
 ```
